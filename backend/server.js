@@ -10,7 +10,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: "https://codesnippetmanager.vercel.app"
+  origin: "https://codesnippetmanager-yzz1.vercel.app"
 }));
 
 app.use(express.json());
