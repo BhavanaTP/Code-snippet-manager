@@ -9,15 +9,7 @@ const snippetRoutes = require('./routes/snippets');
 const app = express();
 
 // Middleware
-app.use(cors({
-  origin: [
-    "https://codesnippetmanager-yzz1.vercel.app",
-    "http://localhost:3000"
-  ],
-  methods: ["GET","POST","PUT","DELETE"],
-  credentials: true
-}));
-
+app.use(cors());
 app.use(express.json());
 
 // Root route
