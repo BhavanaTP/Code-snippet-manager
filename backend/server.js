@@ -9,7 +9,11 @@ const snippetRoutes = require('./routes/snippets');
 const app = express();
 
 // Middleware
+const cors = require("cors");
+
 app.use(cors());
+app.options("*", cors());
+
 app.use(express.json());
 
 // Root route
